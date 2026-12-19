@@ -1,0 +1,5 @@
+name: "douyin_data_video"
+title: "Douyin Data Video"
+description: "Produce a ready-to-post Douyin data video package with verified figures, script, storyboard, cover copy, publishing copy, pinned comment, and sources."
+category: "Work and knowledge"
+include_in_prompt: true
