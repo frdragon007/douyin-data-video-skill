@@ -1,5 +1,23 @@
 # Douyin Data Video Skill
 
+## 适合场景
+数据/财经/互联网/职场/消费观察短视频；把报告新闻转成可发布视频；需要成品+文案+数据来源一次交付。
+
+## 怎么安装
+```bash
+git clone https://github.com/frdragon007/douyin-data-video-skill.git
+```
+放入 Agent Skills 目录，或把 SKILL.md 作为系统提示加载。
+
+## 示例输出
+> 用抖音数据视频 Skill，围绕“AI短剧为什么抢走用户时间”做一条可以直接发布的视频。成品、文案和数据来源一起交付。
+
+输出口播稿、分镜、封面文案、发布文案、置顶评论和逐条来源表，见 examples/example-package.md。
+
+[示例图位置：发布包封面/分镜，待补真实图]
+
+---
+
 一个把数据选题做成“可以直接发布”的抖音短视频发布包的 Agent Skill。
 
 它固化的不是某一条视频，而是一套可复用流程：
